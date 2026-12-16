@@ -1,6 +1,8 @@
 # Deploy del venerdì
 
-Tower defence in pixel art, in italiano, per telefono e computer. Sono le 17:58 di venerdì e qualcuno ha appena fatto un deploy: sei piccoli Claude devono tenere in piedi il server fino a lunedì mattina.
+Tower defence in pixel art, in italiano, per telefono e computer. Sono le 17:58 di venerdì e qualcuno ha appena fatto un deploy: sei piccoli Claude devono tenere in piedi i sistemi fino a lunedì mattina.
+
+Si esplora una mappa a piedi, con la croce o toccando lo schermo. Ogni sistema è un livello: rosso se è vulnerabile, poi arancione, giallo e verde con una, due e tre stelle. Le stelle aprono le porte verso le zone successive.
 
 Si gioca qui: https://francescomarz8.github.io/deploy-del-venerdi/
 
