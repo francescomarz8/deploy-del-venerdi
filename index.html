@@ -793,7 +793,7 @@ const ZN=[{n:'Internet',a:[1,5,4,10],f:['#46618f','#425b87'],b:'#86a5da'},{n:'Pe
 const COR=[[7,6,7],[11,18,20],[3,35,37],[7,47,49]],GT=[{x:11,y:19,q:5,z:2},{x:3,y:36,q:12,z:3},{x:7,y:48,q:18,z:4}];
 const ND=[['cdn',2,11,2],['login',11,11,2],['api',6,14,2],['landing',9,24,2],['bronze',2,24,2],['silver',2,30,2],['gold',10,30,2],['db',3,41,2],['cerca',10,41,2],['legacy',6,52,3]];
 const FOE=[['typo','nul'],['psw','fish'],['nul','typo'],['typo','typo'],['int','leak'],['nul','loop'],['psw','tro'],['loop','nul'],['int','fish'],['leg','psw']];
-const FRA={sk:'#a9adf8',s2:'#8488e0',hr:'curl',hc:'#8a5a3c',h2:'#a9744e',bd:'goat',bc:'#8a5a3c',c:['o','O']},GIO={sk:'#a9d3ff',s2:'#86b6ea',hr:'crop',hc:'#a3704a',h2:'#c49064',gl:1,c:['p','#cf6f93']},SHA={sk:'#bdeba6',s2:'#97cf7f',hr:'shave',hc:'#4a3a3a',bd:'short',bc:'#3a2c33',gl:1,big:1,c:['b','B']},MOH={sk:'#d3b8f7',s2:'#b394e0',hr:'curl',hc:'#2b2230',h2:'#4d4058',bd:'full',bc:'#2b2230',c:['w','W']},MIC={sk:'#b9cbdc',s2:'#94aac2',hr:'crop',hc:'#8a5a3c',h2:'#a9744e',bd:'chin',bc:'#8a5a3c',c:['l','G']},FAB={sk:'#93e6da',s2:'#6bc9bc',hr:'short',hc:'#2b2230',h2:'#4d4058',c:['r','R']};
+const FRA={sk:'#a9adf8',s2:'#8488e0',hr:'curl',hc:'#8a5a3c',h2:'#a9744e',bd:'goat',bc:'#8a5a3c',c:['o','O']},GIO={sk:'#a9d3ff',s2:'#86b6ea',hr:'crop',hc:'#a3704a',h2:'#c49064',gl:1,c:['p','#cf6f93']},SHA={sk:'#bdeba6',s2:'#97cf7f',hr:'shave',hc:'#4a3a3a',bd:'short',bc:'#3a2c33',gl:1,big:1,c:['b','B']},MOH={sk:'#d3b8f7',s2:'#b394e0',hr:'curl',hc:'#2b2230',h2:'#4d4058',bd:'full',bc:'#2b2230',c:['w','W']},MIC={sk:'#b9cbdc',s2:'#94aac2',hr:'crop',hc:'#8a5a3c',h2:'#a9744e',bd:'chin',bc:'#8a5a3c',c:['l','G']},FAB={sk:'#93e6da',s2:'#6bc9bc',hr:'short',hc:'#2b2230',h2:'#4d4058',c:['#3f5fc4','#2c4496']};
 const NP=[{n:'Francesco',x:9,y:3,l:FRA,t:['Hai considerato l\'AI Act?','Ricorda: l\'AI può commettere errori.','Human in the loop. In questo caso l\'umano sei tu.','Ho seguito il deploy in piedi, dallo standing desk. È caduto lui, io no.'],e:'Tutto verde! Adesso manca solo la documentazione per l\'AI Act.'},
 {n:'Michael',x:9,y:10,l:MIC,t:['Non è così.','Funziona già tutto, ma non si può vedere.','Hai ragione tu. Però non è così.','L\'architettura è giusta. È la realtà che non è aggiornata.'],e:'Funzionava già tutto. Adesso si può anche vedere.'},
 {n:'Fabio',x:10,y:14,l:FAB,bo:1},
@@ -845,6 +845,9 @@ const man=o=>art(20,27,g=>{const b=o.big?1:0,S=(x,y,w,h,c)=>R(g,x,y,w,h,c);
  for(const x of[7,12])S(x,8,1,2,'k');
  if(o.gl){for(const x of[5,11]){S(x,7,4,4,'k');S(x+1,8,2,2,'w');S(x+(x<9?2:1),9,1,1,'k')}S(9,8,2,1,'k')}});
 for(const p of NP)p.a=man(p.l);
+const GFA=art(14,14,g=>{const S=(x,y,w,h,c)=>R(g,x,y,w,h,c);
+ S(2,7,10,7,'#f58fb5');S(10,7,2,7,'#d9668f');S(2,7,10,1,'#c9557f');S(1,4,12,3,'#ffb3cf');S(11,4,2,3,'#e87fa6');S(6,4,2,10,'w');S(7,7,1,7,'W');
+ S(3,1,3,2,'w');S(8,1,3,2,'w');S(2,2,1,1,'w');S(11,2,1,1,'w');S(4,2,1,1,'#c9557f');S(9,2,1,1,'#c9557f');S(5,3,4,1,'w');S(6,2,2,2,'W')});
 /* ---------- il personaggio ---------- */
 const hx=c=>{c=PAL[c]||c;return[1,3,5].map(i=>parseInt(c.substr(i,2),16))},mix=(a,b,t)=>{const x=hx(a),y=hx(b);return'#'+x.map((v,i)=>Math.round(v+(y[i]-v)*t).toString(16).padStart(2,'0')).join('')};
 const AVC=[['Bianco','#fff6e6'],['Arancione','#f58a3c'],['Rosso','#d8404a'],['Giallo','#ffd35c'],['Verde','#58b368'],['Blu','#4fa4e8'],['Viola','#8f5fc4'],['Rosa','#f59ab5'],['Corallo','#ff7a66'],['Lime','#b6e05a'],['Menta','#7fe0c0'],['Turchese','#2fb5b0'],['Notte','#34407a'],['Lavanda','#c5b0f2'],['Cioccolato','#8a5a3c'],['Grafite','#5c5878']];
@@ -970,7 +973,7 @@ const mapDraw=()=>{if(!WB)worldB();const d=devicePixelRatio||1,[px,py]=px_(),L=i
    const t=pix(tr(MP[i].n)),w=t.width+6,X0=Math.round(x-w/2);R(C,X0-1,y+1,w+2,14,'k');R(C,X0,y+2,w,12,SCO[s][1]);C.drawImage(t,X0+3,y);for(let j=0;j<3;j++)C.drawImage(STR[j<s?1:0],Math.round(x-14+j*10),y-a.height-9-(j==1?2:0));
    if(run&&run.m==i&&!run.won){const b=Math.round(Math.abs(Math.sin(T*4))*2);R(C,x+14,y-38-b,9,11,'k');R(C,x+15,y-37-b,7,9,'w');R(C,x+16,y-35-b,2,5,'k');R(C,x+19,y-35-b,2,5,'k')}}]);
   for(let j=0;j<3-s;j++){const k=FOE[i][j%2],q=T*(.5+j*.12)+j*2.1+i,e=EA[k][(T*5|0)%2].i,ex=x+Math.cos(q)*(n[3]*8+15),ey=y-13+Math.sin(q)*11;z.push([ey,()=>{C.globalAlpha=.25;disc(C,ex,ey,e.width*.35,2,'k');C.globalAlpha=1;put(e,ex,ey,Math.sin(q)>0,k=='leg'?.6:1)}])}});
- for(const p of NP){if(!vis(p.y*TS))continue;const x=p.x*TS+8,y=p.y*TS+14;z.push([y,()=>{C.globalAlpha=.3;disc(C,x,y,6,2,'k');C.globalAlpha=1;put(p.a,x,y+2+(Math.sin(T*2+p.x)>.6?1:0),px<x-8);if(p.bo&&bonR&&!bon){const b=Math.round(Math.abs(Math.sin(T*3))*3);R(C,x-5,y-40-b,10,10,'k');R(C,x-4,y-39-b,8,8,'r');R(C,x-1,y-39-b,2,8,'y');R(C,x-4,y-36-b,8,2,'y')}}])}
+ for(const p of NP){if(!vis(p.y*TS))continue;const x=p.x*TS+8,y=p.y*TS+14;z.push([y,()=>{C.globalAlpha=.3;disc(C,x,y,6,2,'k');C.globalAlpha=1;put(p.a,x,y+2+(Math.sin(T*2+p.x)>.6?1:0),px<x-8);if(p.bo&&bonR&&!bon){const b=Math.round(Math.abs(Math.sin(T*3))*3);put(GFA,x,y-29-b)}}])}
  {const mv=wp.mv,h=mv?Math.round(Math.abs(Math.sin(wp.ph/16*Math.PI))*4):Math.sin(T*3)>.5?1:0;z.push([py+.5,()=>{C.globalAlpha=.35;disc(C,px,py,8,2.6,'k');C.globalAlpha=1;put(avA(av)[wp.d==1?1:0],px,py+4-h,wp.d==2);avF(C,av,px,py-h)}])}
  z.sort((a,b)=>a[0]-b[0]);for(const q of z)q[1]();
  for(const q of ZN){const t=pix(tr(q.n)),x=Math.max(q.a[2]*TS+5,8-X),y=q.a[0]*TS-13;if(!vis(y)||8-X+W<0)continue;R(C,x-5,y,t.width+10,17,'k');R(C,x-4,y+1,t.width+8,15,'#4a3a66');C.drawImage(t,x,y+1)}
